@@ -6,7 +6,13 @@ use App\Http\Controllers\AuthController;
 
 Route::get("/", [GeneralController::class, "home"])->name("home");
 
-Route::get("/about", [GeneralController::class, "about"])->name("about");
+Route::get("/findyourpet", [GeneralController::class, "findyourpet"])->name("findyourpet");
+
+Route::get("/shelters", [GeneralController::class, "shelters"])->name("shelters");
+
+Route::get("/subscriptions", [GeneralController::class, "subscriptions"])->name("subscriptions");
+
+Route::get("/forum", [GeneralController::class, "forum"])->name("forum");
 
 Route::get("/contacts", [GeneralController::class, "contacts"])->name("contacts");
 
