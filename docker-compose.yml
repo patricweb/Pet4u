@@ -1,0 +1,27 @@
+services:
+  pet4u_web:
+    build:
+      context: ./pet4u_web
+      dockerfile: Dockerfile
+    ports:
+      - "8000:80"
+    volumes:
+      - ./pet4u_web:/var/www/html
+    depends_on:
+      - pet4u_db
+    environment:
+      - APP_ENV=local
+      - APP_DEBUG=true
+  pet4u_db:
+    image: mysql:8.0
+    environment:
+      MYSQL_DATABASE: pet4u_db
+      MYSQL_USER: patric
+      MYSQL_PASSWORD: patric
+      MYSQL_ROOT_PASSWORD: root_password
+    ports:
+      - "3306:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+volumes:
+  db_data:

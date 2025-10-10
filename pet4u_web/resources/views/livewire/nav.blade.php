@@ -1,13 +1,48 @@
-<nav class="mt-4 border border-gray-300 w-full shadow-sm">
-    <ul class="flex justify-center items-center gap-6 text-gray-700 py-2 font-medium">
-        <li>
-            <a class="hover:text-orange-600 duration-200" href="{{ route('home') }}" wire:navigate>Home</a>
-        </li>
-        <li>
-            <a class="hover:text-orange-600 duration-200" href="{{ route('about') }}" wire:navigate>About</a>
-        </li>
-        <li>
-            <a class="hover:text-orange-600 duration-200" href="{{ route('contacts') }}" wire:navigate>Contacts</a>
-        </li>
-    </ul>
+<nav class="bg-white border-b border-gray-200 sticky top-0 z-50 shadow-sm">
+    <div class="container mx-auto px-4">
+        <ul class="flex items-center justify-center gap-8 py-4">
+            <li>
+                <a href="{{ route('home') }}" 
+                   wire:navigate 
+                   class="text-gray-700 font-medium hover:text-yellow-600 transition duration-200">
+                    Home
+                </a>
+            </li>
+            <li>
+                <a href="{{ route('findyourpet') }}" 
+                   wire:navigate 
+                   class="text-gray-700 font-medium hover:text-yellow-600 transition duration-200">
+                    Find your pet
+                </a>
+            </li>
+            <li>
+                <a href="{{ route('shelters') }}" 
+                   wire:navigate 
+                   class="text-gray-700 font-medium hover:text-yellow-600 transition duration-200">
+                    Shelters
+                </a>
+            </li>
+            <li>
+                <a href="{{ route('subscriptions') }}" 
+                   wire:navigate 
+                   class="text-gray-700 font-medium hover:text-yellow-600 transition duration-200">
+                    Subscriptions
+                </a>
+            </li>
+            <li>
+                <a href="{{ route('forum') }}" 
+                   wire:navigate 
+                   class="text-gray-700 font-medium hover:text-yellow-600 transition duration-200">
+                    Forum
+                </a>
+            </li>
+            <li>
+                <a href="{{ route('contacts') }}" 
+                   wire:navigate 
+                   class="text-gray-700 font-medium hover:text-yellow-600 transition duration-200">
+                    Contacts
+                </a>
+            </li>
+        </ul>
+    </div>
 </nav>
